@@ -287,6 +287,43 @@
         }
       ],
       "uuid": "bfda3d19-dadc-47e8-a8f2-11591604b647"
+    },
+    {
+      "start_time": 0,
+      "end_time": 35,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Joey lets the original video play for the first 35 seconds before he says anything. In the clip, a man doing curls gets asked \"How many more you got? Probably like 5, 6, right?\" and treats the question like an insult, with text on screen complaining about people asking how many sets he has left. Putting this clip first is a strategic move. Viewers form their own opinion before Joey shows up, and since that opinion almost always matches his, he looks credible before he has argued anything. This only works because of TikTok's stitch feature. The video combines two modes: the original creator's footage and on-screen text, followed by Joey's spoken commentary. The clip is the exigence for Joey's response, and it also doubles as his evidence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Context"
+        },
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Exigence"
+        },
+        {
+          "category": "Means of Communication",
+          "tag": "Medium"
+        },
+        {
+          "category": "Means of Communication",
+          "tag": "Modality"
+        },
+        {
+          "category": "Platform",
+          "tag": "Affordance"
+        }
+      ],
+      "uuid": "973bf5f7-14c9-4fc7-bb71-11db0a47e5c7"
     }
   ],
   "set": "Default",
