@@ -394,6 +394,43 @@
         }
       ],
       "uuid": "5c5cf2e9-4a9c-4f4e-8c60-7d875ff563be"
+    },
+    {
+      "start_time": 36,
+      "end_time": 42,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Joey opens by repeating \"bro\" over and over, copying the way the original creator talks. Before he makes a single point, the mocking tone tells the audience how to feel about this guy, which is an appeal to pathos. It also causes a problem for his ethos. His whole brand is built on positivity, yet his first move here is ridicule. His audience probably doesn't mind, since they are already irritated with the creator and the mockery lets them enjoy that irritation. This is the point where the video starts to look like the content it is responding to. The original creator posted a video that was built to make people angry, and Joey answers it with a reaction designed to get that same angry engagement."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Purpose"
+        },
+        {
+          "category": "Rhetorical Appeals",
+          "tag": "Ethos"
+        },
+        {
+          "category": "Rhetorical Appeals",
+          "tag": "Pathos"
+        },
+        {
+          "category": "Misc.",
+          "tag": "Sarcasm"
+        },
+        {
+          "category": "Misc.",
+          "tag": "Ragebait"
+        }
+      ],
+      "uuid": "163a4f03-d602-45fa-9c00-bf6d3fec2cba"
     }
   ],
   "set": "Default",
