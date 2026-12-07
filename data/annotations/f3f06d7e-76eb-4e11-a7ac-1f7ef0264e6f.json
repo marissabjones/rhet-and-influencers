@@ -324,6 +324,39 @@
         }
       ],
       "uuid": "973bf5f7-14c9-4fc7-bb71-11db0a47e5c7"
+    },
+    {
+      "start_time": 0,
+      "end_time": 90,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Joey calls himself the \"CEO of gym positivity,\" but this video spreads the exact behavior he is criticizing. A stitch puts the original clip in front of Joey's audience of over 10 million followers across platforms, and TikTok links the stitch back to the original creator's account. The person who got rude about a simple question ends up with more views because Joey called him out. Joey never has to create anything controversial himself. He finds a video that already makes people angry and circulates it again with his commentary attached. By the time he shows up at 35 seconds, he is mostly repeating what his audience already thinks. The video ends up feeding the same cycle of outrage and absurd content that it claims to push back against."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Exigence"
+        },
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Purpose"
+        },
+        {
+          "category": "Means of Communication",
+          "tag": "Circulation"
+        },
+        {
+          "category": "Misc.",
+          "tag": "Ragebait"
+        }
+      ],
+      "uuid": "cd3e7264-3150-4362-82ae-2fddd4d1b24c"
     }
   ],
   "set": "Default",
