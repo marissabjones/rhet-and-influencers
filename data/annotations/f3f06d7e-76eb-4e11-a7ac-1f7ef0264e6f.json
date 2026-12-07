@@ -522,6 +522,35 @@
         }
       ],
       "uuid": "49c26872-e7e4-49ee-bbec-23aa00537c5d"
+    },
+    {
+      "start_time": 88,
+      "end_time": 90,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Joey ends the video with \"until then, mind your business and do better.\" After using sarcasm and reasoning for most of the video, he drops both and finishes with a direct command. This last line is pure pathos. It is one more jab at the creator, and it has the same dismissive attitude Joey spent the video criticizing. The ending also fits the callout genre, where videos usually close with a verdict on the person being called out. A short, blunt line like this is easy to remember and easy for viewers to repeat in the comments. It condenses the whole video into one moment. It doesn't add any new argument, but it gives the audience something clean to react to, which keeps the engagement going."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Rhetorical Appeals",
+          "tag": "Pathos"
+        },
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Purpose"
+        },
+        {
+          "category": "Means of Communication",
+          "tag": "Genre"
+        }
+      ],
+      "uuid": "5a8c0c83-a64f-4f97-bf93-8f64c427b66f"
     }
   ],
   "set": "Default",
