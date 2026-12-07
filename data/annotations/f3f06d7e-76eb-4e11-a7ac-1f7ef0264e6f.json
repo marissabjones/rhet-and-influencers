@@ -357,6 +357,43 @@
         }
       ],
       "uuid": "cd3e7264-3150-4362-82ae-2fddd4d1b24c"
+    },
+    {
+      "start_time": 35,
+      "end_time": 40,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "When Joey appears, he is sitting in his car instead of a gym or a branded set. Filming from the driver's seat is a familiar move in reaction videos, and viewers tend to read it as unplanned. It looks like he saw the clip and had to respond right away instead of waiting until he got home. That sense of urgency makes his commentary feel authentic. It also builds his ethos. Joey comes across as a regular gym-goer who got annoyed, the same as his viewers, and less like a big creator with sauces and coaching to sell. There is some pathos here too. The setting shows he is personally bothered, which gives the audience permission to be bothered with him. Once viewers see him as relatable, they give more weight to everything that follows."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Audience"
+        },
+        {
+          "category": "Rhetorical Appeals",
+          "tag": "Ethos"
+        },
+        {
+          "category": "Rhetorical Appeals",
+          "tag": "Pathos"
+        },
+        {
+          "category": "Means of Communication",
+          "tag": "Genre"
+        },
+        {
+          "category": "Misc.",
+          "tag": "Authenticity "
+        }
+      ],
+      "uuid": "5c5cf2e9-4a9c-4f4e-8c60-7d875ff563be"
     }
   ],
   "set": "Default",
