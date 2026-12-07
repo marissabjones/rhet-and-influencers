@@ -493,6 +493,35 @@
         }
       ],
       "uuid": "2c181708-38c2-41ed-9ff4-237b9857f6b8"
+    },
+    {
+      "start_time": 76,
+      "end_time": 85,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Joey tells the creator that if he wants to act this way, he should build his own private gym. The suggestion looks like logic, since it technically solves the problem. Nobody takes it seriously, though, because a home gym is expensive and unrealistic for almost everyone. The line works as ridicule. It makes the creator's complaint seem even more absurd by showing what it would actually take to never be asked a question at the gym. This also speaks to Joey's gym-going audience. Many of them have probably been asked the same question and just answered it. The joke lets them feel reasonable by comparison, and that pulls them closer to Joey."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Rhetorical Appeals",
+          "tag": "Logos"
+        },
+        {
+          "category": "Rhetorical Appeals",
+          "tag": "Pathos"
+        },
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "49c26872-e7e4-49ee-bbec-23aa00537c5d"
     }
   ],
   "set": "Default",
