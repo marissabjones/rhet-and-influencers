@@ -431,6 +431,35 @@
         }
       ],
       "uuid": "163a4f03-d602-45fa-9c00-bf6d3fec2cba"
+    },
+    {
+      "start_time": 36,
+      "end_time": 85,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "For most of the commentary, Joey talks to the original creator instead of his own viewers. The sarcastic \"bro\" and the home gym suggestion are both aimed at the man in the clip. This changes what the audience is doing. They are watching someone else get corrected, so they never feel like they are the ones being persuaded. Joey's message is about gym etiquette, but almost everyone watching already agrees with him, so there is nobody to convince. As the communicator, he acts as a spokesperson for everyone who follows the unwritten rules of the gym. Viewers get to feel like they are on the winning side of an argument without doing anything, and that feeling is a big part of why they keep coming back to his page."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Audience"
+        },
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Message"
+        },
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Communicator"
+        }
+      ],
+      "uuid": "2690a321-9f49-4873-945c-a12040d4861c"
     }
   ],
   "set": "Default",
