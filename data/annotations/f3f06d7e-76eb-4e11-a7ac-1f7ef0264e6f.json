@@ -460,6 +460,39 @@
         }
       ],
       "uuid": "2690a321-9f49-4873-945c-a12040d4861c"
+    },
+    {
+      "start_time": 43,
+      "end_time": 72,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In this section Joey sarcastically explains what a gym is. His reasoning is simple: the gym is a shared space, so being asked how many sets you have left is normal, and getting upset about it is rude. On the surface this is logos. He lays the logic out step by step as if the creator has never been inside a gym before. The sarcasm is doing most of the work, though. Spelling out something this obvious makes the creator look ridiculous, and that is an emotional appeal. His audience already accepted the logic before he said it. What they actually get from this part is the satisfaction of watching the creator get talked down to, so the etiquette lesson ends up mattering less than the humiliation that delivers it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Rhetorical Appeals",
+          "tag": "Logos"
+        },
+        {
+          "category": "Rhetorical Appeals",
+          "tag": "Pathos"
+        },
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Message"
+        },
+        {
+          "category": "Misc.",
+          "tag": "Sarcasm"
+        }
+      ],
+      "uuid": "2c181708-38c2-41ed-9ff4-237b9857f6b8"
     }
   ],
   "set": "Default",
