@@ -147,8 +147,17 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Video Title",
+          "text": "Joey Swoll: \"There is NOTHNG wrong with politely asking someone how many sets they have left.\"",
           "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "bold": true,
+          "text": ""
         }
       ]
     },
@@ -190,6 +199,6 @@
   "slug": "ragebait",
   "created_at": "2026-09-07T20:54:52.157Z",
   "created_by": "marissabjones",
-  "updated_at": "2026-09-22T02:54:36.696Z",
-  "updated_by": "mmhoopes"
+  "updated_at": "2026-12-07T21:09:19.560Z",
+  "updated_by": "Preston-Rumney"
 }
