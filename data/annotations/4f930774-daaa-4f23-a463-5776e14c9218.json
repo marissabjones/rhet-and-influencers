@@ -185,6 +185,39 @@
         }
       ],
       "uuid": "1efed22b-014f-4f4a-8c5c-928ca414ca73"
+    },
+    {
+      "start_time": 285,
+      "end_time": 291,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Chamberlain orders room service to her room in Paris after she lands. An aspect of her self brand is that she is a major coffee drinker. In the beginning of the video she says that she is  excited to try the coffee in Paris. She gets a latte and takes a sip and then remembers to take an instagram picture of it. Afterwards, she calls herself a “basic bitch” for taking a photo of her coffee and is being critical of herself and social media culture. She acknowledges that the social media trends seem “basic” but participates in them herself. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "\n"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Message"
+        },
+        {
+          "category": "Misc.",
+          "tag": "Self-deprecation"
+        }
+      ],
+      "uuid": "35ca88db-b743-4088-be6b-f44161918dae"
     }
   ],
   "set": "Default",
