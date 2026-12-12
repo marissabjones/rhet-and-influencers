@@ -218,6 +218,35 @@
         }
       ],
       "uuid": "35ca88db-b743-4088-be6b-f44161918dae"
+    },
+    {
+      "start_time": 1057,
+      "end_time": 1129,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "While riding to the event for fashion week, Chamberlain vlogs in the car expressing how she is excited and nervous when seeing all the people and cameras. While getting her photo taken at various spots, she includes little anecdotes about how she feels like a “bad ass bitch” and also includes how her feet hurt. She also includes an on screen text pop up saying “one of the scariest moments of my life” establishing the fact that she is at a high prestige event and feels a bit of imposter syndrome making her more relatable to her audience. She also ends with how she wishes she could do this every week even though it was scary at first. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Audience"
+        },
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Message"
+        },
+        {
+          "category": "Misc.",
+          "tag": "Authenticity "
+        }
+      ],
+      "uuid": "98865494-6542-4abe-91db-318d4853c038"
     }
   ],
   "set": "Default",
