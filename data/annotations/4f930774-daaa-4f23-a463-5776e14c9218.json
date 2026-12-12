@@ -152,6 +152,39 @@
         }
       ],
       "uuid": "c5fb7806-325a-4155-8874-e7870662ba22"
+    },
+    {
+      "start_time": 0,
+      "end_time": 52,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Chamberlain explains the exigence for filming this video. She is explaining her reason for this vlog while she is getting ready to leave the house. She is making a coffee, which is a major aspect of her self brand, and preparing to leave for the airport. She explains to her viewers that she had never expected to do anything like this before, but she is going to travel to Paris and attend Fashion Week. She is being sent by Louis Vuitton and Youtube as a sponsorship opportunity. She is vlogging to fulfil a sponsorship but also a lifelong dream of traveling to Paris. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Exigence"
+        },
+        {
+          "category": "Misc.",
+          "tag": "Absurdity"
+        },
+        {
+          "category": "Misc.",
+          "tag": "Authenticity "
+        },
+        {
+          "category": "Rhetorical Situation",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "1efed22b-014f-4f4a-8c5c-928ca414ca73"
     }
   ],
   "set": "Default",
